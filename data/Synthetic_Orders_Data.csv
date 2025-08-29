@@ -1,0 +1,101 @@
+orderNumber,customerFirstName,customerLastName,date,price,status,productIdsOrdered
+1001,Sophia,Doe,2024-11-20,91.92,Processing,[349]
+1002,John,Lee,2024-11-21,279.15,Cancelled,"[516, 189]"
+1003,Olivia,Wilson,2024-11-22,362.22,Cancelled,"[228, 317, 111]"
+1004,Daniel,Johnson,2024-11-23,456.32,Processing,"[175, 109]"
+1005,Sarah,Wilson,2024-11-24,101.11,Shipped,"[137, 305, 347, 317]"
+1006,Michael,Anderson,2024-11-25,22.47,Pending,"[588, 236]"
+1007,John,Taylor,2024-11-26,289.1,Processing,"[305, 341, 119]"
+1008,Daniel,Brown,2024-11-27,28.46,Processing,[127]
+1009,Sarah,Lee,2024-11-28,252.85,Shipped,"[121, 300, 572, 135]"
+1010,James,Lee,2024-11-29,407.11,Cancelled,[305]
+1011,Emily,Lee,2024-11-30,305.11,Processing,"[508, 167, 276]"
+1012,Daniel,Taylor,2024-12-01,92.82,Cancelled,"[347, 193, 369]"
+1013,Olivia,Lee,2024-12-02,235.24,Cancelled,[325]
+1014,John,Brown,2024-12-03,351.07,Shipped,"[564, 167, 165]"
+1015,John,Wilson,2024-12-04,133.33,Processing,"[329, 167]"
+1016,Emma,Thomas,2024-12-05,234.51,Pending,"[151, 315, 580]"
+1017,Emma,Smith,2024-12-06,461.86,Shipped,"[236, 105, 161, 556]"
+1018,Sarah,Martinez,2024-12-07,412.23,Shipped,[556]
+1019,David,Lee,2024-12-08,399.57,Cancelled,[268]
+1020,John,Johnson,2024-12-09,486.71,Pending,"[377, 276]"
+1021,Sarah,Taylor,2024-12-10,78.67,Processing,"[381, 369]"
+1022,Michael,Martinez,2024-12-11,235.74,Pending,"[377, 347]"
+1023,Sophia,Brown,2024-12-12,342.44,Processing,"[159, 260, 307, 201]"
+1024,Emma,Anderson,2024-12-13,203.21,Shipped,[307]
+1025,Olivia,Doe,2024-12-14,285.55,Processing,[145]
+1026,Olivia,Anderson,2024-12-15,84.15,Shipped,[117]
+1027,John,Lee,2024-12-16,413.89,Pending,"[393, 220]"
+1028,Daniel,Anderson,2024-12-17,199.57,Processing,"[181, 540, 317, 141]"
+1029,David,Wilson,2024-12-18,271.16,Shipped,"[323, 201, 345]"
+1030,Daniel,Taylor,2024-12-19,164.07,Processing,"[363, 347]"
+1031,Emma,Taylor,2024-12-20,375.89,Pending,"[355, 121]"
+1032,David,Taylor,2024-12-21,362.24,Processing,"[149, 548]"
+1033,Michael,Wilson,2024-12-22,35.05,Pending,"[596, 189, 103]"
+1034,Daniel,Taylor,2024-12-23,318.18,Shipped,"[181, 331]"
+1035,James,Anderson,2024-12-24,405.34,Cancelled,"[220, 556, 369]"
+1036,Sophia,Martinez,2024-12-25,367.32,Shipped,"[169, 395]"
+1037,Daniel,Wilson,2024-12-26,80.39,Pending,"[532, 540, 197]"
+1038,Sarah,Taylor,2024-12-27,214.45,Cancelled,"[292, 337, 252, 313]"
+1039,Michael,Martinez,2024-12-28,474.93,Processing,[353]
+1040,Sophia,Thomas,2024-12-29,181.19,Shipped,[389]
+1041,Michael,Anderson,2024-12-30,137.08,Processing,"[193, 125, 353]"
+1042,Emily,Smith,2024-12-31,489.58,Pending,"[133, 236]"
+1043,David,Brown,2025-01-01,293.64,Cancelled,"[228, 300]"
+1044,John,Doe,2025-01-02,92.7,Shipped,"[119, 329]"
+1045,Emily,Brown,2025-01-03,421.41,Cancelled,[159]
+1046,Emma,Taylor,2025-01-04,376.94,Cancelled,"[373, 300, 353]"
+1047,Michael,Smith,2025-01-05,473.17,Pending,"[377, 540]"
+1048,John,Brown,2025-01-06,424.03,Processing,"[105, 300]"
+1049,David,Lee,2025-01-07,252.9,Shipped,"[313, 357]"
+1050,Sarah,Thomas,2025-01-08,380.16,Pending,"[201, 157, 121, 337]"
+1051,Sarah,Anderson,2025-01-09,280.65,Processing,[177]
+1052,Sophia,Thomas,2025-01-10,358.28,Shipped,[137]
+1053,Sophia,Wilson,2025-01-11,371.28,Shipped,"[185, 268]"
+1054,Sarah,Wilson,2025-01-12,489.06,Pending,"[137, 580]"
+1055,James,Doe,2025-01-13,168.2,Processing,"[395, 145, 117]"
+1056,Sarah,Anderson,2025-01-14,325.69,Cancelled,"[127, 596, 151]"
+1057,Olivia,Anderson,2025-01-15,386.57,Processing,"[145, 313]"
+1058,John,Taylor,2025-01-16,139.29,Pending,"[369, 395, 185, 572]"
+1059,James,Anderson,2025-01-17,145.12,Cancelled,"[345, 300]"
+1060,Sarah,Anderson,2025-01-18,416.54,Processing,"[349, 353, 167, 379]"
+1061,Olivia,Wilson,2025-01-19,88.91,Pending,"[111, 333, 121]"
+1062,Sarah,Doe,2025-01-20,135.93,Processing,"[268, 161]"
+1063,Emily,Brown,2025-01-21,264.14,Shipped,"[169, 371, 189]"
+1064,Daniel,Taylor,2025-01-22,87.41,Cancelled,"[145, 305, 548]"
+1065,David,Doe,2025-01-23,250.74,Processing,"[572, 228, 516, 193]"
+1066,David,Johnson,2025-01-24,56.08,Shipped,"[189, 300]"
+1067,Emma,Martinez,2025-01-25,473.86,Cancelled,"[357, 516, 540, 508]"
+1068,James,Wilson,2025-01-26,101.42,Processing,"[197, 369, 347]"
+1069,Emily,Doe,2025-01-27,197.2,Pending,"[268, 167]"
+1070,Sophia,Anderson,2025-01-28,456.3,Cancelled,"[323, 321, 220]"
+1071,John,Doe,2025-01-29,424.26,Shipped,[323]
+1072,David,Brown,2025-01-30,71.06,Pending,[357]
+1073,Emma,Brown,2025-01-31,122.58,Shipped,"[572, 177, 313, 516]"
+1074,Emily,Taylor,2025-02-01,192.0,Cancelled,"[369, 268, 532, 329]"
+1075,David,Thomas,2025-02-02,267.25,Cancelled,"[284, 157, 532, 556]"
+1076,Sarah,Anderson,2025-02-03,207.41,Processing,"[596, 381]"
+1077,Olivia,Thomas,2025-02-04,357.07,Pending,[292]
+1078,John,Martinez,2025-02-05,254.05,Cancelled,[125]
+1079,Emily,Thomas,2025-02-06,272.58,Pending,"[105, 333, 540]"
+1080,Olivia,Martinez,2025-02-07,153.02,Pending,"[540, 129]"
+1081,John,Martinez,2025-02-08,246.18,Cancelled,"[105, 357, 183, 129]"
+1082,Daniel,Martinez,2025-02-09,215.48,Cancelled,"[169, 313, 580, 337]"
+1083,James,Doe,2025-02-10,261.56,Cancelled,"[165, 220]"
+1084,Sophia,Johnson,2025-02-11,468.94,Processing,"[111, 365, 129, 201]"
+1085,Olivia,Thomas,2025-02-12,283.63,Pending,[300]
+1086,Emily,Smith,2025-02-13,499.21,Processing,"[135, 377, 252, 317]"
+1087,Sarah,Brown,2025-02-14,443.6,Shipped,"[373, 397]"
+1088,Sarah,Brown,2025-02-15,145.6,Processing,[345]
+1089,Emily,Doe,2025-02-16,197.25,Cancelled,"[117, 121, 305]"
+1090,Olivia,Wilson,2025-02-17,121.29,Cancelled,"[373, 309, 117]"
+1091,David,Lee,2025-02-18,309.88,Processing,"[524, 385, 556]"
+1092,Sarah,Martinez,2025-02-19,407.42,Shipped,"[117, 395]"
+1093,Emma,Wilson,2025-02-20,374.71,Processing,"[153, 516, 135, 212]"
+1094,Olivia,Brown,2025-02-21,260.62,Shipped,"[379, 309]"
+1095,Emma,Martinez,2025-02-22,455.72,Processing,"[193, 331, 212]"
+1096,Daniel,Doe,2025-02-23,352.73,Shipped,"[159, 347]"
+1097,Olivia,Thomas,2025-02-24,99.77,Pending,"[191, 135, 349, 236]"
+1098,Daniel,Johnson,2025-02-25,278.73,Shipped,"[369, 143, 169, 387]"
+1099,David,Smith,2025-02-26,142.07,Shipped,[516]
+1100,John,Thomas,2025-02-27,102.56,Processing,[175]
