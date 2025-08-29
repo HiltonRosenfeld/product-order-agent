@@ -1,3 +1,8 @@
+# E-Commerce AI Agent
+
+Retrieving from both Structured and Unstructured Data
+![Design](./assets/E-Commerce_AI_Agent.png)
+
 ## Agent Questions
 
 - Tell me about order 1001
